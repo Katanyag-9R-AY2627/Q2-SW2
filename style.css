@@ -1,0 +1,16 @@
+body {
+    padding-top: 66px;
+    padding-bottom: 56px;
+}
+
+.hero-section {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)), 
+                      url('https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.p');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card {
+    border-radius: 8px;
+}
