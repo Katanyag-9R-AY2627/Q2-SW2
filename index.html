@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Seatwork 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3 fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.png" alt="OBMC Logo" width="70" height="70" class="rounded-circle">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Enroll</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Contact Us</a>
+                    </li>
+                </ul>
+                <a href="#" class="btn btn-primary btn-sm px-3">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero-section flex-grow-1 py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h1 class="fw-bold text-dark">Get in Touch</h1>
+                <p class="text-muted">We'd love to hear from you! Send us a message using the form below.</p>
+            </div>
+
+            <div class="row g-4 align-items-start">
+                
+                <div class="col-lg-8">
+                    <div class="card shadow-sm border-0 p-4">
+                        <h2 class="h4 text-primary fw-bold mb-3">Send Us a Message</h2>
+                        <form>
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label visually-hidden">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" placeholder="First Name *" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label visually-hidden">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" placeholder="Last Name *" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="emailAddress" class="form-label visually-hidden">Email Address</label>
+                                <input type="email" class="form-control" id="emailAddress" placeholder="Email Address *" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subjectSelect" class="form-label visually-hidden">Subject</label>
+                                <select class="form-select form-control" id="subjectSelect" required>
+                                    <option selected disabled value="">Subject Dropdown...</option>
+                                    <option value="admissions">Admissions & Enrollment</option>
+                                    <option value="academics">Academics</option>
+                                    <option value="general">General Inquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="messageText" class="form-label visually-hidden">Message</label>
+                                <textarea class="form-control" id="messageText" rows="4" placeholder="Your message here..." required></textarea>
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card shadow-sm border-0 overflow-hidden">
+                        <div class="card-header bg-primary text-white py-3">
+                            <h2 class="h5 mb-0 fw-bold">Contact Info</h2>
+                        </div>
+                        <div class="card-body p-4">
+                            <p class="mb-1 fw-bold small">Office Address:</p>
+                            <p class="text-muted small mb-3">3 Eisenhower St., Bgy. Greenhills, San Juan City, Metro Manila, Philippines</p>
+
+                            <p class="mb-1 fw-bold small">Phone:</p>
+                            <p class="text-muted small mb-3">+63 2 8722 9720 to 26</p>
+
+                            <p class="mb-1 fw-bold small">Email:</p>
+                            <p class="text-muted small mb-3">info@obmontessori.edu.ph</p>
+
+                            <p class="mb-1 fw-bold small">Working Hours:</p>
+                            <p class="text-muted small mb-0">Mon - Fri: 8:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 fixed-bottom">
+        <div class="container">
+            <small>&copy; 2026 OB Montessori Center. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
